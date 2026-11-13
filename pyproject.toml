@@ -8,7 +8,7 @@ version = "0.7.37"
 description = "BuckyOS shared development script base library, including build, install, remote management tools"
 readme = "README.md"
 requires-python = ">=3.8"
-license = {text = "MIT"}
+license = {text = "Apache-2.0"}
 authors = [
     {name = "BuckyOS Team"}
 ]
@@ -54,6 +54,7 @@ buckyos-cert = "buckyos_devkit.cert_mgr:main"
 buckyos-sn-test = "buckyos_devkit.sn_test:main"
 
 [tool.setuptools]
+license-files = ["LICENSE", "NOTICE"]
 packages = ["buckyos_devkit", "buckyos_devkit.remote"]
 
 [tool.setuptools.package-dir]

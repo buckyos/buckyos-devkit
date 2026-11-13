@@ -103,3 +103,9 @@ util.check_process_exists("/path/to/process")
 - PyYAML >= 6.0
 - Paramiko >= 3.0.0
 - Requests >= 2.28.0
+
+## License
+
+Project-authored code is licensed under [Apache-2.0](LICENSE). See [NOTICE](NOTICE) for retained notices. Third-party dependencies and bundled assets keep their own licenses. The separately installed BuckyOS runtime is [AGPL-3.0-only](https://github.com/buckyos/buckyos/blob/main/LICENSE); this repository's Apache license does not replace its terms or those of other bundled programs.
+
+Paramiko remains LGPL-2.1. Distributors must retain its applicable notices and satisfy its source and modification requirements independently of this project's Apache license.
