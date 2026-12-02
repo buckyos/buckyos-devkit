@@ -79,7 +79,8 @@ def _run_buckyos_json(argv: List[str], cwd: Path) -> Dict[str, Any]:
         command,
         shell=True,
         cwd=cwd,
-        text=True,
+        encoding="utf-8",
+        errors="replace",
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
     )
