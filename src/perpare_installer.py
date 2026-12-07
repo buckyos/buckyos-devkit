@@ -102,12 +102,11 @@ def prepare_installer(target_dir, channel, os_name, arch, version, builddate):
     print(f"# remove meta_index.db from {bin_dir}")
 
     clean_dir = os.path.join(target_dir, "etc")
-    print(f"clean all .pem and .toml files and start_config.json in {clean_dir}")
+    print(f"clean all .pem and .toml files in {clean_dir}")
     for file in glob.glob(os.path.join(clean_dir, "*.pem")):
         os.remove(file)
     for file in glob.glob(os.path.join(clean_dir, "*.toml")):
         os.remove(file)
-    os.remove(os.path.join(clean_dir, "start_config.json"))
     os.remove(os.path.join(clean_dir, "node_identity.json"))
     for file in glob.glob(os.path.join(clean_dir, "*.zone.json")):
         os.remove(file)

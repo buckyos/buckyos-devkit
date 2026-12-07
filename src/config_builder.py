@@ -10,7 +10,7 @@
 # - rootfs/local/did_docs/ put necessary doc cache
 # - rootfs/node_daemon/root_pkg_env/pkgs/meta_index.db.fileobj local auto-update "last update time cache", this file ensures no auto-update is triggered
 # - rootfs/etc/machine.json configure based on target environment web3 gateway config and trusted publishers
-# - rootfs/etc/activated identity file group (start_config.json, $zoneid.zone.json, node_identity.json, node_private_key.pem, TLS cert files, ownerconfig under .buckycli directory)
+# - rootfs/etc/activated identity file group ($zoneid.zone.json, node_identity.json, node_private_key.pem, TLS cert files, ownerconfig under .buckycli directory)
 #
 # SN file structure differs from standard ood
 # - Has necessary identity file group
@@ -133,7 +133,7 @@ def _copy_identity_outputs(
     etc_dir = ensure_dir(target_dir / "etc")
 
     copy_if_exists(user_dir / f"{zone_id}.zone.json", etc_dir / f"{zone_id}.zone.json")
-    for name in ("start_config.json", "node_identity.json", "node_private_key.pem"):
+    for name in ("node_identity.json", "node_private_key.pem"):
         copy_if_exists(node_dir / name, etc_dir / name)
 
     buckycli_dir = ensure_dir(etc_dir / ".buckycli")
